@@ -191,7 +191,7 @@
 
   /* ---------- OBSERVATION GALLERY ---------- */
   .obs-sub{color:var(--mut-light);font-size:14px;font-weight:600;margin:42px 0 14px}
-  .taxa-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .taxa-cards{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
   .taxa{background:#fff;border:1px solid #e7e7ec;border-radius:16px;padding:14px;display:block;transition:transform .15s,box-shadow .15s}
   .taxa:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(0,0,0,.09)}
   .taxa .ph{aspect-ratio:1;border-radius:10px;overflow:hidden;background:#f1f1f4}
