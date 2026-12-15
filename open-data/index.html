@@ -84,6 +84,7 @@
     <div class="pills">
       <span class="pill"><b>Licence</b> CC BY 4.0</span>
       <span class="pill"><b>Status</b> Not yet released; first release planned for February 2027</span>
+      <span class="pill"><b>Sample run</b> <a href="#access">download now</a></span>
       <span class="pill"><b>Early access</b> <a href="#access">on request</a></span>
       <span class="pill"><b>Hosting</b> Registry of Open Data on AWS (application in progress)</span>
       <span class="pill"><b>Updates</b> weekly once released, as new samples are processed</span>
@@ -127,7 +128,9 @@
 <section class="band tight" id="access">
   <div class="wrap prose">
     <h2>How to access it</h2>
-    <div class="callout"><b>Not available yet.</b> We have applied to the Registry of Open Data on AWS. Once the dataset is accepted and the first release is out, the data will sit in a public Amazon S3 bucket that anyone can read without an AWS account. The bucket name and ready-to-run commands will be posted here then.</div>
+    <h3>Try a sample now</h3>
+    <p>Download one full imaging run from Pier 9, San Francisco Bay, collected on 15 October 2026, to see the files before the full release: <a href="https://github.com/babo989/PelagicaSite/releases/download/sample-pier9-2026-10-15/pelagica-sample-pier9-2026-10-15.zip">download the sample run</a> (zip, 19 MB, <a href="https://github.com/babo989/PelagicaSite/releases/tag/sample-pier9-2026-10-15">release page</a>). It holds 8,279 object images and uses the same layout as the full dataset: <code>sample.json</code>, <code>acquisition.json</code>, <code>objects.parquet</code>, the EcoTaxa TSV and the <code>images/</code> folder. Its <code>README.md</code> explains every file and column. It's licensed CC BY 4.0.</p>
+    <div class="callout"><b>Full dataset not available yet.</b> We have applied to the Registry of Open Data on AWS. Once the dataset is accepted and the first release is out, the data will sit in a public Amazon S3 bucket that anyone can read without an AWS account. The bucket name and ready-to-run commands will be posted here then.</div>
     <h3>Want early access?</h3>
     <p>If you'd like to work with the data before the public release, for research, model training or comparison with your own sampling, email <a href="mailto:hello@pelagica.io?subject=Early%20access%20to%20Pelagica%20data">hello@pelagica.io</a> with a line about what you plan to do. We can share pre-release samples under the same CC BY 4.0 licence. Early users' feedback shapes the first release.</p>
     <h3>Planned layout</h3>
@@ -144,7 +147,7 @@ objects.parquet          one row per imaged object, all samples
     <dl class="facts">
       <dt>Hosting</dt><dd>Public Amazon S3 bucket, US West (Oregon) region planned</dd>
       <dt>Registry listing</dt><dd>Application in progress. The listing on the Registry of Open Data on AWS will follow once the dataset is accepted.</dd>
-      <dt>Documentation</dt><dd>Published with the first release.</dd>
+      <dt>Documentation</dt><dd>The README in the <a href="https://github.com/babo989/PelagicaSite/releases/download/sample-pier9-2026-10-15/pelagica-sample-pier9-2026-10-15.zip">sample run</a> explains every file and column. The full dataset's README comes with the first release.</dd>
     </dl>
   </div>
 </section>
